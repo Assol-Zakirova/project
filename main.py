@@ -1,2 +1,3 @@
-a=3
-print(a**2)
+
+b=8
+print(b**2)
